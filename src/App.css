@@ -1,0 +1,109 @@
+.wrapper {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+
+.container-sales-overview {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 1200px;
+}
+.container-sales-overview article {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 350px;
+    height: 300px;
+}
+
+.article-1 {
+    background-color: #a1d4c0;
+    border: solid #308564 1px;
+}
+
+.article-1 h2 {
+    color: #308564;
+}
+
+.article-2 {
+    background-color: #a1ddf7;
+    border: solid #3181a3 1px;
+}
+
+.article-2 {
+    color: #3181a3;
+}
+
+.article-3 {
+    background-color: #f0849d;
+    border: solid #bf1d42 1px;
+}
+
+.article-3 {
+    color: #bf1d42;
+}
+
+.bestSellingTv {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    border: dashed black 2px;
+    width: 1200px;
+    margin-bottom: 20px;
+    gap: 50px;
+    background-color: lightgray;
+}
+
+.inventoryTvs {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    width: 1200px;
+    margin-bottom: 20px;
+    gap: 50px;
+}
+
+.tv-pictures {
+    width: 300px;
+    height: auto;
+}
+
+.tvInformation {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.tv-assets {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8px;
+}
+
+.tv-option {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.tv-assets img {
+    width: 20px;
+    height: 20px;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 1200px;
+}
